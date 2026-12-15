@@ -3,7 +3,7 @@ import { flushSync } from 'react-dom';
 import { createRuntime } from './core/runtime.js';
 import type { Runtime, RuntimeSnapshot } from './core/types';
 import App from './ui/App';
-import './styles/cream.css';
+import './styles/app.css';
 
 const root = createRoot(document.getElementById('app')!);
 // Runtime effects have one explicit owner, with matching teardown for HMR.

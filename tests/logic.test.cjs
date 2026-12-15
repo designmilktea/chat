@@ -38,7 +38,7 @@ run(`state.category=db.categories.find(c=>c.name==='健康').id`);assert.equal(r
 run(`state.category='';state.query='';state.date='2000-01'`);assert.equal(run('filteredChats().length'),0,'month filter');
 const c=await registered.get('open_private_chat').execute({chatId});assert.equal(c.id,chatId);
 assert.ok(storage.get('minerva-room-v1').includes('尚未確認'),'mutations persist');
-const css=fs.readFileSync('src/styles/cream.css','utf8');assert.match(css,/\.thought\{[^}]*margin:18px 0 0 auto/,'all thoughts align right');
+const css=fs.readFileSync('src/styles/app.css','utf8');assert.match(css,/\.thought\{[^}]*margin:18px 0 0 auto/,'all thoughts align right');
 const html=(fs.readFileSync('index.html','utf8')+fs.readFileSync('vite.config.ts','utf8'));assert.match(html,/<dialog[^>]*aria-labelledby/);assert.match(html,/lang="zh-Hant"/);
 // Revised interaction and category workflows.
 assert.ok(!node('app').innerHTML.includes('A LITTLE SPACE'));
